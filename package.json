@@ -11,9 +11,9 @@
     "serve": "^11.3.0"
   },
   "scripts": {
-    "start": "serve -s",
-    "test":"mocha",
-    "test:watch":"mocha --watch"
+    "start": "node init && serve -s",
+    "test": "mocha",
+    "test:watch": "mocha --watch"
   },
   "keywords": [
     "prime",
